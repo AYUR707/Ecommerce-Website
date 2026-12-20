@@ -1,42 +1,94 @@
-# Ecommerce-Website-College-Project
-Final Year Project for students as Ecommerce website especially different webpages. Top class Website Development project that made by combination of front end programming languages such as HTML, CSS &amp; JS.
+# TECH BAY 🛒
 
-Tech : HTML & CSS
+### A Multi-Page E-Commerce Website
 
-### Click on play button see Demo:
+TECH BAY is a frontend-based E-Commerce Website developed as an individual academic project using HTML5, CSS3, and JavaScript. The website provides a user-friendly shopping interface with multiple webpages and interactive elements.
 
-https://user-images.githubusercontent.com/28294942/137707143-5db5ccac-f475-42b5-9065-0788094b70db.mov
+The project demonstrates essential e-commerce functionalities, including product browsing, shopping cart management, user registration, login, and checkout.
 
+## 🚀 Features
 
+- **Home Page** – Main landing page with an overview of the website.
+- **Product Browsing** – Explore and browse available products.
+- **Shopping Cart** – Add, remove, and update product quantities.
+- **Product Search & Filtering** – Find products easily.
+- **User Registration** – Registration interface for new users.
+- **User Login** – Login interface for existing users.
+- **Form Validation** – Input validation for user forms.
+- **Checkout** – Checkout interface for placing orders.
+- **Responsive Design** – Layout designed to adapt to different screen sizes.
+- **Multiple Webpages** – Separate pages for Home, Products, About Us, Contact Us, Registration, Login, Shopping Cart, and Checkout.
 
-**You Can use this Beautiful Project for your college Project and get good marks too.**
+## 🛠️ Technologies Used
 
-Email me Now **vatshayan007@gmail.com** to get this Full Project Code, PPT, Report, Synopsis, Video Presentation and Research paper of this Project.
+- HTML5 – Website structure
+- CSS3 – Styling and layout
+- JavaScript – Interactive functionality
 
-💌 Feel free to contact me for any kind of help on any projects.
- 
-### HOW TO RUN THE PROJECT-
-⚡ Email me at **vatshayan007@gmail.com** to get a detailed Guide report with Code to run the project with source Code.
+## 📂 Project Pages
 
-### Need Code, Documents & Explanation video ? 
+1. Home
+2. Products
+3. About Us
+4. Contact Us
+5. Registration
+6. Login
+7. Shopping Cart
+8. Checkout
 
-## How to Reach me :
+## 💻 How to Run the Project
 
-### Mail : vatshayan007@gmail.com 
+Follow these steps to run TECH BAY on your local system:
 
-### WhatsApp: **+91 9310631437** (Helping 24*7) **[CHAT](https://wa.me/message/CHWN2AHCPMAZK1)** 
+1. Clone the repository:
 
-### Website : https://www.finalproject.in/
+   ```bash
+   git clone https://github.com/AYUR707/Ecommerce-Website.git
+   ```
 
-### 1000 Computer Science Projects : https://www.computer-science-project.in/
+2. Navigate to the project directory:
 
-### More Web Dev Project : https://youtube.com/playlist?list=PL5g-9zkOohaFVr4-D344gUd-2vGMot-18&si=7Z--kjOJghZno4bv
+   ```bash
+   cd Ecommerce-Website
+   ```
 
-Mail/Message me for Projects Help 🙏🏻
+3. Open the project folder in Visual Studio Code or any code editor.
 
-### Liked Project?
-If you Like Idea/ Research Paper/Project then Mail or Click on Star button🙏🏻
+4. Open `index.html` in your web browser.
 
-**This is Open Source Web development Project**
+5. Explore the website and its different pages.
 
-### Web Development Projects Playlist : https://youtube.com/playlist?list=PL5g-9zkOohaFVr4-D344gUd-2vGMot-18
+## 🎓 Academic Project Information
+
+- **Project Name:** TECH BAY
+- **Project Type:** Individual Project
+- **Developer:** Ayur Kumar
+- **Course:** B.Sc. Computer Applications
+- **Institution:** St. Xavier's College, Ranchi
+- **Academic Year:** 2026
+
+## 👨‍💻 About the Developer
+
+**Ayur Kumar**
+
+Developer | B.Sc. Computer Applications
+
+St. Xavier's College, Ranchi
+
+📍 Ranchi, Jharkhand, India
+
+- **GitHub:** [AYUR707](https://github.com/AYUR707)
+- **LinkedIn:** [Ayur Kumar](https://www.linkedin.com/in/ayur-a2466432a)
+- **Email:** [bhartiayur@gmail.com](mailto:bhartiayur@gmail.com)
+
+## 📬 Contact
+
+For queries or project-related discussions, feel free to reach out.
+
+**Email:** bhartiayur@gmail.com
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
+
+© 2026 Ayur Kumar. All Rights Reserved.
